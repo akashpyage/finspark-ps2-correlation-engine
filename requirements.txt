@@ -1,0 +1,18 @@
+# FinSpark'26 - PS2: AI-Driven Correlation Engine
+# Install with: pip install -r requirements.txt
+
+# Dashboard framework (runs the web interface)
+streamlit
+
+# Data handling (processes cyber + transaction data)
+pandas
+numpy
+
+# Charts and graphs (visualizations on dashboard)
+plotly
+
+# Math/statistics library (used by correlation engine)
+scipy
+
+# Graph/network analysis (links cyber events to transactions)
+networkx
